@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <span>Julio Macuacua</span>
+      </div>
+      <nav class="nav">
+    <ul class="nav-list">
+        <a href="index.html" class="btn-voltar">Inicio</a>
+     <a href="#sobre">Sobre mim</a>
+        <a href="#curriculo">Currículo</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+  </nav>
+
+    </div>
+  </header>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Julio Claudio Macuacua</h1>
+          <h2>Estudante</h2>
+          <p>
+          Sou desenvolvedor focado em criar soluções web simples, eficientes
+            e responsivas. Busco minha primeira oportunidade na área de tecnologia.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projetos" class="btn primary">Ver projetos</a>
+            <a href="#contato" class="btn outline">Entrar em contato</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-wrapper">
+            <img src="img/perfil.jpg" alt="Foto de perfil">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="jc">Sobre mim</h2>
+        <div class="section-content two-columns">
+          <div>
+        <p>Ola! eu sou julio, uma estudante de programação e redes,
+        gosto de aprender coisas novas todos os dias e melhorar 
+        as minhas habilidades na área de reparação de computadores 
+        redes e desenvolvimento web</p>
+        <p>No meu tempo levre, gosto de treinar, ouvir musica, assistir 
+        séries e experimentar novas ideias para projectos. Sou curioso, 
+      dedicado e dedicado e gosto de resolver problemas de forma 
+    rapida e eficiente. </p>
+    <p>O meu objectivo é crescer na área de TI, desevolver sites mas 
+    profissionais, aprender novas linguagens de programação ajudar outras 
+     pessoas com soluções tecnologicas. </p>
+          </div>
+          <div>
+            <ul class="info-list">
+              <li><strong>Nome:</strong>Julio Claudio Macuacua</li>
+              <li><strong>Cidade:</strong> Maputo, Moçambique</li>
+              <li><strong>Email:</strong> juliomacuacua2329@.com</li>
+              <li><strong>Telefone:</strong> +258 869556504</li>
+              <li><strong>Disponibilidade:</strong> Estágio / Trabalho full-time</li>
+            </ul>
+          </div>
+      </div>
+    </section>
+    <section id="curriculo" class="section bg-light">
+  <div class="container">
+    <h2>Currículo</h2>
+    <div class="section-content two-columns">
+      <div>
+        <h3>Formação</h3>
+        <div class="card-list">
+          <div class="card">
+            <h4>Técnico de Suporte Informático</h4>
+            <p class="card-subtitle">Instituto de Transportes e Comunicações • 2025 - 2026</p>
+            <p>
+              Suporte técnico em sistemas informáticos, manutenção e resolução de problemas.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Programação</h4>
+            <p class="card-subtitle">Instituto de Transportes e Comunicações • 2026</p>
+            <p>
+              Ao estudar programação, aprendi a pensar de forma lógica, resolver problemas de maneira estruturada
+              e criar pequenos projetos usando linguagens como HTML, CSS e JavaScript. Também desenvolvi paciência,
+              atenção aos detalhes e a capacidade de aprender continuamente.
+            </p>
+          </div>
+        </div>
+        <h3>Línguas</h3>
+        <ul class="skills-list">
+          <li>
+            <span>Português</span>
+            <div class="skill-bar"><div style="--skill-level: 95%;"></div>
+          </li>
+          <li>
+            <span>Inglês</span>
+            <div class="skill-bar"><div style="--skill-level: 70%;"></div>
+          </li>
+          <li>
+            <span>Changana</span>
+            <div class="skill-bar"><div style="--skill-level: 85%;"></div>
+          </li>
+        </ul>
+      <div class="cv-download">
+        <h3>Baixar Currículo</h3>
+        <p>Você pode baixar meu currículo completo em PDF:</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+<button onclick="gerarPDF()">📄 Baixar CV em PDF</button>
+
+<script>
+  function gerarPDF() {
+    const elemento = document.getElementById('curriculo'); 
+    const opt = {
+      margin:       0.5,
+      filename:     'JulioMacuacuaCV.pdf',
+      image:        { type: 'jpeg', quality: 0.98 },
+      html2canvas:  { scale: 2 },
+      jsPDF:        { unit: 'in', format: 'a4', orientation: 'portrait' }
+    };
+    html2pdf().set(opt).from(elemento).save();
+  }
+</script>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="jc1">
+            </div>
+          </div>
+          <div>
+            <h3 class="h">Experiência</h3>
+            <div class="card-list">
+              <div class="card">
+                <h4>Tecnico de Suporte Informatico</h4>
+                <p class="card-subtitle">Julios Tech • 2026 - 2026</p>
+                  <p card-subtitle 2>
+       Como tecnico de suporteinformatico da empresa Julios Tech, eu era responsável por garantir que toda 
+        a infraestrutura tecnológica funcionasse sem interrupções 
+        No meu dia a dia, eu atendia os utilizadores sempre que surgiam 
+         problemas com computadores, redes, softwares
+        ou equipamentos. Eu fazia diagnósticos, resolvia falhas, 
+        instalava e configurava sistemas  e assegurava que tudo
+        estivesse atualizado e seguro.
+    
+        Em resumo, o meu papel como técnico de suporte informático era garantir
+         que a tecnologia não fosse um obstáculo,
+        mas sim uma ferramenta para que a empresa pudesse funcionar de forma eficiente
+         e contínua.
+      </p>
+    </section>
+    <section id="projetos" class="flutuar">
+      <div class="container">
+        <h class="hjc">Projetos</h2>
+        <p class="section-intro">
+        </p>
+        <div class="grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="projecto/5.jpg" alt="Projeto 1">
+            </div>
+            <div class="project-body">
+              <h3>Projeto 1</h3>
+              <p>
+                Teste da rede, aula pratica de MGRPD
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="projecto/123.PNG" alt="Projeto 2">
+            </div>
+            <div class="project-body">
+              <h3>Projeto 2</h3>
+              <p>
+              Montagem de uma LAN no Escritorio da Julios Tech
+              </p>
+              <a href="projecto/MGRPD.pdf" class="project-link" target="_blank">Ver projeto</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="projecto/2.jpg" src="projecto/3.jpg" alt="Projeto 3">
+            </div>
+            <div class="project-body">
+              <h3>Projeto 3</h3>
+              <p>
+                Criacao e Montagem da Tomada 
+              </p>
+              <a href="#" class="project-link" target="_blank">Ver projeto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="habilidades" class="section bg-light">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <li>
+  <span>HTML</span>
+  <div class="skill-bar">
+    <div style="--skill-level: 75%;"></div>
+  </div>
+</li>
+<li>
+  <span>CSS</span>
+  <div class="skill-bar">
+    <div style="--skill-level: 60%;"></div>
+  </div>
+</li>
+<li>
+  <span>JavaScript</span>
+  <div class="skill-bar">
+    <div style="--skill-level: 10%;"></div>
+  </div>
+</li>
+<li>
+  <span>Git / GitHub</span>
+  <div class="skill-bar">
+    <div style="--skill-level: 15%;"></div>
+  </div>
+</li>
+<section></section>
+          <div>
+            <h3>Habilidades comportamentais</h3>
+            <ul class="info-list">
+              <li><strong>Comunicação:</strong> Boa comunicação em equipe</li>
+              <li><strong>Organização:</strong> Capacidade de planejar e cumprir prazos</li>
+              <li><strong>Aprendizado:</strong> Facilidade em aprender novas tecnologias</li>
+              <li><strong>Trabalho em equipe:</strong> Colaboração em projetos e grupos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="galeria" class="section">
+      <div class="container">
+        <h2>Galeria</h2>
+        <p class="section-intro">
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="galeria/3.jpg" alt="Imagem 1">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/4.jpg" alt="Imagem 2">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/9.jpg" alt="Imagem 3">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/Screenshot_20251101-202710.png" alt="Imagem 4">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/5.jpg" alt="Imagem 4">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/6.jpg" alt="Imagem 4">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/7.jpg" alt="Imagem 4">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/8.jpg" alt="Imagem 4">
+          </div>
+          <div class="gallery-item">
+            <img src="galeria/1.jpg" alt="Imagem 4">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contato" class="section bg-light">
+      <div class="container">
+        <h2>Contato</h2>
+        <div class="section-content two-columns">
+          <div>
+            <p>
+              Se você quiser entrar em contato para oportunidades, parcerias ou
+              dúvidas, use o formulário ou os dados ao lado. Ou pelo Whatsapp
+            </p>
+            <ul class="info-list">
+              <li><strong>Email:</strong> juliomacuacua2329@gmail.com</li>
+              <li><strong>Telefone:</strong> +258 869556504</li>
+              <li><strong>GitHub:</strong> <a href="#" target="_blank">github.com/julomacuacua443-hue</a></li>
+            </ul>
+          </div>
+        <form class="contact-form" action="https://formspree.io/f/juliomacuacua443@gmail.com" method="POST">
+  <div class="form-group">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+  </div>
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Zebito23@gmail.com" required>
+  </div>
+  <div class="form-group">
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+  </div>
+  <button type="submit" class="btn primary">Enviar mensagem</button>
+</form>
+    <div class="whatsapp-contact">
+      <a href="https://wa.me/869556404" target="_blank" class="whatsapp-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+        Mandar mensagem no WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-content">
+    <p>© <span id="year"></span> Julio Macuacua. Programador Amador mas Esforçado.</p>
+  </div>
+</footer>
+</body>
+</html>
